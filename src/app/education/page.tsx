@@ -15,6 +15,23 @@ const educationPage = () => {
         <Heading>My Education</Heading>
       </div>
       <div className="w-full h-fit flex flex-col">
+        {/* current */}
+        <div className="w-full h-fit flex">
+          <FramerWrapper y={0} x={-100} delay={0.35} className="w-1/4 font-rubik flex items-center justify-evenly text-lg max-sm:text-base ">
+            7/7/2025
+          </FramerWrapper>
+          <FramerWrapper y={0} x={100} delay={0.35} className="relative w-3/4 border-l-4 border-l-[#3c3c3c] p-4 gap-3 education_point ">
+            <div className="text-2xl font-rubik max-sm:text-xl">
+              Graduation 12 Grade, <br /> Quang Trung
+              High School
+            </div>
+            <p className=" font-poppins text-base w-full text-primary  max-sm:text-xs">
+                I am currently graduation Quang Trung High School. 
+                {/* The program has provided me with a well-rounded education, covering both theoretical foundations and practical applications of computer science. */}
+            </p>
+          </FramerWrapper>
+        </div>
+        {/* past */}
         <div className="w-full h-fit flex">
           <FramerWrapper y={0} x={-100} delay={0.35} className="w-1/4 font-rubik flex items-center justify-evenly text-lg max-sm:text-base ">
             End 2024 - Half 2025
@@ -25,7 +42,7 @@ const educationPage = () => {
               High School
             </div>
             <p className=" font-poppins text-base w-full text-primary  max-sm:text-xs">
-                I am currently Studying Quang Trung High School. 
+                I am Study Quang Trung High School. 
                 {/* The program has provided me with a well-rounded education, covering both theoretical foundations and practical applications of computer science. */}
             </p>
           </FramerWrapper>
