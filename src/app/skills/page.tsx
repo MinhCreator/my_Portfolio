@@ -64,19 +64,21 @@ const skillPage = () => {
             My Stats
           </h1>
           <div className="w-full h-fit flex-row flex flex-wrap items-center gap-x-40 lg:gap-x-20 gap-y-9 lg:justify-center xl:justify-center">
-            <Image
+            <img
               src={portfolioConfig.skills.techCard[0].src}
               //src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MinhCreator&theme=2077"
               alt={portfolioConfig.skills.techCard[0].alt}
-              height={300}
-              width={450}
+              height="300px"
+              width="450px"
+              loading="lazy"
             />
-            <Image
+            <img
               src={portfolioConfig.skills.techCard[1].src}
              // src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinhCreator&layout=donut&count_private=true&show_icons=true&theme=radical&hide_border=false"
               alt={portfolioConfig.skills.techCard[1].alt}
-              height={298}
-              width={450}
+              height="298px"
+              width="450px"
+              loading="lazy"
             />
             {/* <SkillsFooter items={language} /> */}
           </div>

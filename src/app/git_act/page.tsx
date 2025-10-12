@@ -18,15 +18,17 @@ const GithubActivitiesPage = () => {
         <div className="grid gap-4 lg:grid-cols-2 xl:grid-cols-2 2xl:grid-cols-3 grid-rows-* md:grid-cols-1 sm:grid-cols-1">
           {/* Github stats */}
           <a href="https://github.com/MinhCreator">
-            <Image
+            <img
+              loading='lazy'
               alt="github stats"
-              height={130}
+              height="130px"
               src="https://github-readme-stats.vercel.app/api?username=MinhCreator&count_private=true&show_icons=true&custom_title=GitHub%20Stats&hide_border=false&theme=defaults"
             />
           </a>
           {/* Github streak */}
           <a href="https://git.io/streak-stats">
-            <Image
+            <img
+              loading='lazy'
               className="right-10 bottom-10 flex"
               src="https://github-readme-streak-stats.herokuapp.com?user=MinhCreator&theme=defaults&hide_border=false&border_radius=10.5&card_width=465&card_height=180&fire=EB5454"
               alt="GitHub Streak"
@@ -34,13 +36,15 @@ const GithubActivitiesPage = () => {
           </a>
 
           {/* profile summary */}
-          <Image
+          <img
+            loading='lazy'
             src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MinhCreator&theme=blueberry"
             alt="github-profile"
           />
 
           {/* activity graph */}
-          <Image
+          <img
+            loading='lazy'
             src="https://github-readme-activity-graph.vercel.app/graph?username=MinhCreator&theme=react&custom_title=Contribution%20Graph%20in%20the%20last%2031%20days&hide_border=false"
             alt="activity-graph"
           />
@@ -53,13 +57,14 @@ const GithubActivitiesPage = () => {
             <source
               media="(prefers-color-scheme: dark)"
               src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=92376650&image_size=auto&color_scheme=dark"
-              width="771"
+              width="771px"
               
             ></source>
-            <Image
+            <img
+              loading='lazy'
               alt="Dashboard stats of @MinhCreator"
               src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=92376650&image_size=auto&color_scheme=light"
-              width="850"
+              width="850px"
               
             />
           </a>
@@ -75,7 +80,8 @@ const GithubActivitiesPage = () => {
               width="721"
               
             />
-            <Image
+            <img
+              loading='lazy'
               alt="Contribution Time Distribution of @MinhCreator"
               src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=92376650&period=all_times&image_size=auto&color_scheme=light"
               width="721"

@@ -20,6 +20,7 @@ const SkillsFooter: React.FC<MyComponentProps> = ({ items }) => {
               src={item.icon} 
               alt={item.name} 
               className="w-12 h-12 object-contain"
+              loading="lazy"
             />
             <span className="text-sm text-center font-medium text-muted-foreground">
               {item.name}
