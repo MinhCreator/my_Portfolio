@@ -2,7 +2,7 @@ import Heading from "@/components/Heading";
 import SkillsFooter from "@/components/SkillsFotter";
 import { Badge } from "@/components/ui/badge";
 import { LightbulbIcon } from "lucide-react";
-
+import Image from "next/image";
 // import html from "../../../public/html.png";
 // import css from "../../../public/css.png";
 // import scss from "../../../public/scss.png";
@@ -22,7 +22,7 @@ import { portfolioConfig } from "@/config/portfolio.config";
 import FramerWrapper from "@/components/animation/FramerWrapper";
 const skillPage = () => {
   // const language = [
-  //   { alt: "html", img: html },
+  //   { alt: "html", Image: html },
   //   { alt: "css", img: css },
   //   { alt: "js", img: js },
   //   { alt: "ts", img: ts },
@@ -64,19 +64,19 @@ const skillPage = () => {
             My Stats
           </h1>
           <div className="w-full h-fit flex-row flex flex-wrap items-center gap-x-40 lg:gap-x-20 gap-y-9 lg:justify-center xl:justify-center">
-            <img
+            <Image
               src={portfolioConfig.skills.techCard[0].src}
               //src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MinhCreator&theme=2077"
               alt={portfolioConfig.skills.techCard[0].alt}
-              height="300px"
-              width="450px"
+              height={300}
+              width={450}
             />
-            <img
+            <Image
               src={portfolioConfig.skills.techCard[1].src}
              // src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinhCreator&layout=donut&count_private=true&show_icons=true&theme=radical&hide_border=false"
               alt={portfolioConfig.skills.techCard[1].alt}
-              height="298px"
-              width="450px"
+              height={298}
+              width={450}
             />
             {/* <SkillsFooter items={language} /> */}
           </div>

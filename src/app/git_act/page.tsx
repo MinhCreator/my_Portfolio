@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { Badge } from "@/components/ui/badge";
 import Heading from "@/components/Heading";
 import FramerWrapper from "@/components/animation/FramerWrapper";
@@ -17,15 +18,15 @@ const GithubActivitiesPage = () => {
         <div className="grid gap-4 lg:grid-cols-2 xl:grid-cols-2 2xl:grid-cols-3 grid-rows-* md:grid-cols-1 sm:grid-cols-1">
           {/* Github stats */}
           <a href="https://github.com/MinhCreator">
-            <img
+            <Image
               alt="github stats"
-              height="130px"
+              height={130}
               src="https://github-readme-stats.vercel.app/api?username=MinhCreator&count_private=true&show_icons=true&custom_title=GitHub%20Stats&hide_border=false&theme=defaults"
             />
           </a>
           {/* Github streak */}
           <a href="https://git.io/streak-stats">
-            <img
+            <Image
               className="right-10 bottom-10 flex"
               src="https://github-readme-streak-stats.herokuapp.com?user=MinhCreator&theme=defaults&hide_border=false&border_radius=10.5&card_width=465&card_height=180&fire=EB5454"
               alt="GitHub Streak"
@@ -33,13 +34,13 @@ const GithubActivitiesPage = () => {
           </a>
 
           {/* profile summary */}
-          <img
+          <Image
             src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MinhCreator&theme=blueberry"
             alt="github-profile"
           />
 
           {/* activity graph */}
-          <img
+          <Image
             src="https://github-readme-activity-graph.vercel.app/graph?username=MinhCreator&theme=react&custom_title=Contribution%20Graph%20in%20the%20last%2031%20days&hide_border=false"
             alt="activity-graph"
           />
@@ -53,13 +54,13 @@ const GithubActivitiesPage = () => {
               media="(prefers-color-scheme: dark)"
               src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=92376650&image_size=auto&color_scheme=dark"
               width="771"
-              height="auto"
+              
             ></source>
-            <img
+            <Image
               alt="Dashboard stats of @MinhCreator"
               src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=92376650&image_size=auto&color_scheme=light"
               width="850"
-              height="auto"
+              
             />
           </a>
           
@@ -72,13 +73,13 @@ const GithubActivitiesPage = () => {
               media="(prefers-color-scheme: dark)"
               src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=92376650&period=all_times&image_size=auto&color_scheme=dark"
               width="721"
-              height="auto"
+              
             />
-            <img
+            <Image
               alt="Contribution Time Distribution of @MinhCreator"
               src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=92376650&period=all_times&image_size=auto&color_scheme=light"
               width="721"
-              height="auto"
+              
             />
           </a>
         </div>
