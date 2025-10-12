@@ -7,7 +7,7 @@ const educationPage = () => {
   return (
     // ABOUT PAGE
     <div className="h-full w-full relative flex flex-col items-start gap-5 overflow-hidden">
-      <Badge variant="secondary" className="gap-1.5 py-1 text-lg ">
+      <Badge className="gap-1.5 py-1 text-lg ">
         <Briefcase className="h-5 w-5" />
         Education
       </Badge>
