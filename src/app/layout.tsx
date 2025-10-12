@@ -3,7 +3,7 @@ import { Poppins, Rubik } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import Navbar from "@/components/Navbar";
-import { siteConfig } from "./page";
+import { portfolioConfig } from "@/config/portfolio.config";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -17,60 +17,33 @@ const rubik = Rubik({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://minhcreatorvn.vercel.app"),
+   metadataBase: new URL(portfolioConfig.seo.url),
   title: {
-    default: siteConfig.name,
-    template: `%s - Software Engineer`,
+    default: portfolioConfig.name,
+    template: `%s - ${portfolioConfig.title}`,
   },
-  description: siteConfig.description,
+  description: portfolioConfig.description,
 
   // added new keywords for seo
-  keywords: [
-    "md",
-    "Minh",
-    "CreatorVN",
-    "Md",
-    "MD",
-    "MINH",
-    "Creator",
-    "VN",
-    "VN",
-    "portfolio",
-    "Game developer",
-    "Game",
-    "Game dev",
-    "developer",
-    "PROGRAMMER ",
-    "programmer ",
-    "MINH ",
-    "website",
-    "@minhcreator",
-    "minh",
-    "developer",
-  ],
-  authors: [
-    {
-      name: "MinhCreatorVN",
-      url: "https://github.com/MinhCreator",
-    },
-  ],
-  creator: "MinhCreatorVN",
-
+  keywords: portfolioConfig.seo.keywords,
+  authors: portfolioConfig.seo.authors,
+  creator: portfolioConfig.name,
+ 
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: siteConfig.url,
-    title: siteConfig.name,
-    description: siteConfig.description,
-    images: [`${siteConfig.url}/og-image.png`],
-    siteName: siteConfig.name,
+    url: portfolioConfig.seo.url,
+    title: portfolioConfig.name,
+    description: portfolioConfig.description,
+    images: [`${portfolioConfig.seo.url}/og-image.png`],
+    siteName: portfolioConfig.name,
   },
   twitter: {
     card: "summary_large_image",
-    title: siteConfig.name,
-    description: siteConfig.description,
-    //images: [`${siteConfig.url}/og-image.png`],
-    creator: "@minhcreatorvn",
+    title: portfolioConfig.name,
+    description: portfolioConfig.description,
+    images: [`${portfolioConfig.seo.url}/og-image.png`],
+    creator: portfolioConfig.seo.twitterHandle,
   },
   icons: {
     icon: "/favicon.ico",

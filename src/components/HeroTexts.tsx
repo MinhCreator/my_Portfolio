@@ -1,8 +1,12 @@
 import TextRotator from "./TextRotator";
-
+import { portfolioConfig } from "@/config/portfolio.config";
  
 const HeroTexts = () => {
- 
+  // name template but feature in exprimental
+  const nameParts = portfolioConfig.name.split(" ");
+  const firstName = nameParts[0];
+  const middleName = nameParts.length > 2 ? nameParts[1] : "";
+  const lastName = nameParts.length > 2 ? nameParts[2] : nameParts[1];
   
   return (
     <>

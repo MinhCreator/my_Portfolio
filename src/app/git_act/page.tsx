@@ -6,7 +6,7 @@ const GithubActivitiesPage = () => {
   return (
     // GitHub activities Page
     <div className="h-full w-full relative flex flex-col items-start gap-5 overflow-hidden">
-      <Badge className=" gap-2">
+      <Badge className=" gap-2 text-lg">
         <Github className="h-5 w-5" />
         GitHub activities
       </Badge>

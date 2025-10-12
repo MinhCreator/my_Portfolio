@@ -3,35 +3,35 @@ import FramerWrapper from "@/components/animation/FramerWrapper";
 import Heading from "@/components/Heading";
 import { Badge } from "@/components/ui/badge";
 import { Circle, Heart, User2 } from "lucide-react";
-import ThemeToggle from "@/components/ui/ThemeToggle";
+// import ThemeToggle from "@/components/ui/ThemeToggle";
+import { portfolioConfig } from "@/config/portfolio.config";
 const page = () => {
-  const items = [
-    { hobby: "coding" },
-    { hobby: "playing games" },
-    { hobby: "Watching Anime" },
-    { hobby: "creating Cool Projects" },
-    { hobby: "make amazing game module"},
-  ];
+  // const items = [
+  //   { hobby: "coding" },
+  //   { hobby: "playing games" },
+  //   { hobby: "Watching Anime" },
+  //   { hobby: "creating Cool Projects" },
+  //   { hobby: "make amazing game module"},
+  // ];
+  const items = portfolioConfig.about.hobbies.map((hobby) => ({ hobby }));
 
   return (
     // ABOUT PAGE
     <div className="h-full w-full relative flex flex-col items-start gap-5 overflow-hidden">
-      <Badge className=" gap-2">
+      <Badge variant="secondary" className="gap-1.5 py-1 text-lg">
         <User2 className="h-5 w-5" />
-        About me
+        About me 
       </Badge>
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-5">
        
-          <Heading>
-            Software Engineer And Solo Game <br /> Developer, Come From Viet Nam.
-          </Heading>
-   
-        <FramerWrapper y={0} x={100} >
-          <p className=" font-poppins text-xl w-full text-primary max-sm:text-lg">
-            I am a Solo Developer from 
-            Viet Nam. I love coding from scratch cool web, amazing game projects and also open-source
-            contribuitions. My game based on Godot Engine. With a keen eye for detail and a commitment to delivery
-            speed, I excel at creating my dream game that make you impressive.
+         <Heading>
+          {portfolioConfig.title} And Web <br /> Developer, Based In{" "}
+          {portfolioConfig.about.personalInfo.nationality}.
+        </Heading>
+
+        <FramerWrapper y={0} x={100}>
+          <p className=" font-poppins text-xl w-full text-primary max-sm:text-lg ">
+            {portfolioConfig.about.bio}
           </p>
         </FramerWrapper>
       </div>
