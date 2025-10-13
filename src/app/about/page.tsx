@@ -18,8 +18,8 @@ const page = () => {
   return (
     // ABOUT PAGE
     <div className="h-full w-full relative flex flex-col items-start gap-5 overflow-hidden">
-      <Badge className="gap-1.5 py-1 text-lg">
-        <User2 className="h-5 w-5" />
+      <Badge variant="secondary" className="gap-1.5 py-1 text-lg">
+        <User2 className="h-4 w-4" />
         About me 
       </Badge>
       <div className="flex flex-col gap-5">

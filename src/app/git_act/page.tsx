@@ -7,8 +7,8 @@ const GithubActivitiesPage = () => {
   return (
     // GitHub activities Page
     <div className="h-full w-full relative flex flex-col items-start gap-5 overflow-hidden">
-      <Badge className=" gap-2 text-lg">
-        <Github className="h-5 w-5" />
+      <Badge variant="secondary" className=" gap-2 text-lg">
+        <Github className="h-4 w-4" />
         GitHub activities
       </Badge>
       <div className="flex flex-col gap-3">
@@ -22,7 +22,7 @@ const GithubActivitiesPage = () => {
               loading='lazy'
               alt="github stats"
               height="130px"
-              src="https://github-readme-stats.vercel.app/api?username=MinhCreator&count_private=true&show_icons=true&custom_title=GitHub%20Stats&hide_border=false&theme=defaults"
+              src="https://github-readme-stats.vercel.app/api?username=MinhCreator&show_icons=true&theme=dracula&include_all_commits=true&ring_color=03fcd3"
             />
           </a>
           {/* Github streak */}
