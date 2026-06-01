@@ -80,7 +80,7 @@ export const portfolioConfig = {
       },
       {
         alt: "most used lang",
-        src: "https://github-readme-stats.vercel.app/api/top-langs/?username=MinhCreator&layout=donut&count_private=true&show_icons=true&theme=radical&hide_border=false",
+        src: "https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MinhCreator&layout=donut&count_private=true&show_icons=true&theme=radical&hide_border=false",
       },
     ],
 
@@ -343,6 +343,14 @@ export const portfolioConfig = {
     // },
   ],
 
+  // github activities
+  gitActivies: [
+    {
+      wrapATag: "",
+      imgSRC: "",
+      alt: "",
+    },
+  ],
   // More Links Information
   moreLinks: [
     {

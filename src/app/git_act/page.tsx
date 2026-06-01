@@ -2,13 +2,13 @@ import Image from 'next/image';
 import { Badge } from "@/components/ui/badge";
 import Heading from "@/components/Heading";
 import FramerWrapper from "@/components/animation/FramerWrapper";
-import { Github } from "lucide-react";
+import { Github, FolderGit2 } from "lucide-react";
 const GithubActivitiesPage = () => {
   return (
     // GitHub activities Page
-    <div className="h-full w-full relative flex flex-col items-start gap-5 overflow-hidden">
+    <div className="h-full w-full relative flex flex-col items-start gap-5 overflow-y-auto scrollbar-hide">
       <Badge variant="secondary" className=" gap-2 text-lg">
-        <Github className="h-4 w-4" />
+        <FolderGit2 className="h-4 w-4" />
         GitHub activities
       </Badge>
       <div className="flex flex-col gap-3">
@@ -22,7 +22,7 @@ const GithubActivitiesPage = () => {
               loading='lazy'
               alt="github stats"
               height="130px"
-              src="https://github-readme-stats.vercel.app/api?username=MinhCreator&show_icons=true&theme=dracula&include_all_commits=true&ring_color=03fcd3"
+              src="https://github-readme-stats-fast.vercel.app/api?username=MinhCreator&show_icons=true&theme=dracula&include_all_commits=true&ring_color=03fcd3"
             />
           </a>
           {/* Github streak */}
@@ -93,5 +93,4 @@ const GithubActivitiesPage = () => {
     </div>
   );
 };
-
 export default GithubActivitiesPage;

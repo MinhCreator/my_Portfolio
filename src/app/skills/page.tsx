@@ -21,28 +21,10 @@ import Image from "next/image";
 import { portfolioConfig } from "@/config/portfolio.config";
 import FramerWrapper from "@/components/animation/FramerWrapper";
 const skillPage = () => {
-  // const language = [
-  //   { alt: "html", Image: html },
-  //   { alt: "css", img: css },
-  //   { alt: "js", img: js },
-  //   { alt: "ts", img: ts },
-  //   { alt: "godot", img: gd },
-  //   { alt: "python", img: python },
-  //   { alt: "lua", img: lua },
-  // ];
-  // const framework = [
-  //   { alt: "react", img: react },
-  //   { alt: "nextjs", img: nextjs },
-  //   { alt: "scss", img: scss },
-  //   { alt: "tailwind", img: tailwind },
-  //   { alt: "github", img: github },
-  //   { alt: "vscode", img: vscode },
-  //   { alt: "git", img: vc },
-  // ];
-
+  
   return (
     // SKILLS PAGE
-    <div className="h-full w-full relative flex flex-col items-start gap-5 overflow-hidden">
+    <div className="h-full w-full relative flex flex-col items-start gap-5 overflow-y-auto scrollbar-hide">
       <Badge variant="secondary" className="gap-1.5 py-1 text-lg">
         <LightbulbIcon className="h-4 w-4" />
         My Skills
@@ -66,7 +48,6 @@ const skillPage = () => {
           <div className="w-full h-fit flex-row flex flex-wrap items-center gap-x-40 lg:gap-x-20 gap-y-9 lg:justify-center xl:justify-center">
             <img
               src={portfolioConfig.skills.techCard[0].src}
-              //src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MinhCreator&theme=2077"
               alt={portfolioConfig.skills.techCard[0].alt}
               height="300px"
               width="450px"
@@ -74,7 +55,6 @@ const skillPage = () => {
             />
             <img
               src={portfolioConfig.skills.techCard[1].src}
-             // src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinhCreator&layout=donut&count_private=true&show_icons=true&theme=radical&hide_border=false"
               alt={portfolioConfig.skills.techCard[1].alt}
               height="298px"
               width="450px"

@@ -10,7 +10,7 @@ function TextRotator() {
     <div className="font-poppins text-base sm:text-2xl [text-wrap:balance] text-gray-700">
     I am a {portfolioConfig.title} &
       <span
-        className="inline-flex ml-2 flex-col h-[calc(theme(fontSize.lg)*theme(lineHeight.tight))] sm:h-[calc(theme(fontSize.3xl)*theme(lineHeight.tight))] overflow-hidden"
+        className="inline-flex ml-2 flex-col h-[calc(var(--text-lg)*var(--leading-tight))] sm:h-[calc(var(--text-3xl)*var(--leading-tight))] overflow-hidden"
       >
         <ul
           className="block text-left font-rubik text-lg sm:text-3xl leading-tight [&_li]:block animate-text-slide"

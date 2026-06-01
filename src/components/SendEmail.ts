@@ -1,11 +1,14 @@
 import { Resend } from "resend";
 import {redirect} from  'next/navigation'
 
-
 // EMAIL SENDGING FUCTIONALITY 
 // ADD RESEND_API_KEY IN YOUR .ENV FILE 
-const resend = new Resend(process.env.RESEND_API_KEY);
 export const SendEmail = async (formdata: FormData) => {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    throw new Error("Missing RESEND_API_KEY environment variable");
+  }
+  const resend = new Resend(apiKey);
   const message = formdata.get("message");
   const name = formdata.get("name");
   const SenderEmail = formdata.get("SenderEmail");
@@ -18,7 +21,7 @@ export const SendEmail = async (formdata: FormData) => {
     from: "Contact Form <onboarding@resend.dev>",
     to: `buivonhatminhqwer@gmail.com`,
     subject: `${name} From Contact Form.`,
-    reply_to: `${SenderEmail}`,
+    replyTo: `${SenderEmail}`,
     text: `sender email: ${SenderEmail} 
      ${message}`,
   });
